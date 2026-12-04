@@ -28,3 +28,9 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Application architecture
+- Keep public dashboard routes within the shared workspace provider; private reads and mutations require authenticated server functions so demonstration access never exposes user data.
+- Use the AI Gateway SDK with independent persisted agent stages and native streaming consumption; completed stages are not replayed because inference may bill even on failures.
+- Retrieve legal provisions with native-size semantic embeddings and perform exact citation checking in the pure legal core; model claims never determine verification status.
+- Extract PDF and DOCX text in browser-only dynamic imports; preserve uploaded originals in private storage and version simulated corpus changes separately.
